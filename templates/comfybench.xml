@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>ComfyBench</Name>
+  <Repository>ghcr.io/cyberschorsch/comfybench</Repository>
+  <Registry>https://ghcr.io/cyberschorsch/comfybench</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Cyberschorsch/comfybench/issues</Support>
+  <Project/>
+  <ReadMe/>
+  <Overview>Benchmark image models in ComfyUI against a fixed prompt set, keep every result in a permanent gallery, and compare them side by side.&#13;
+&#13;
+    Bring your own workflows: each model uses its own ComfyUI workflow per mode (txt2img, img2img, inpaint, &#x2026;). Your exported files stay untouched; ComfyBench fills in prompt, seed, size and parameters at runtime.&#13;
+    Systematic variations: prompt variables, parameter sweeps (cfg, sampler, checkpoints, &#x2026;) and LoRA combinations.&#13;
+    Browser UI: set up models and prompts, start and monitor runs, compare, rate and annotate results.&#13;
+    Nothing gets lost: results are versioned, never overwritten, and already generated images are skipped.&#13;
+</Overview>
+  <Category>AI:</Category>
+  <WebUI>http://[IP]:[PORT:8765]</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/Cyberschorsch/comfybench/refs/heads/main/assets/logo.jpg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="Webui" Target="8765" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">876</Config>
+  <Config Name="Data" Target="/data" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/data/comfybench</Config>
+  <Config Name="PUID" Target="99" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="100" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">100</Config>
+  <Config Name="ComfyUI Installation" Target="COMFYUI_URL" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">YOUR_COMFYUI_URL</Config>
+  <TailscaleStateDir/>
+</Container>
