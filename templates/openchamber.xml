@@ -1,15 +1,15 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>openchamber</Name>
-  <Repository>arranhs/openchamber</Repository>
-  <Registry>https://hub.docker.com/r/arranhs/openchamber</Registry>
+  <Repository>ghcr.io/cyberschorsch/openchamber:latest</Repository>
+  <Registry>https://ghcr.io/cyberschorsch/openchamber</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <MyMAC/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
   <Support/>
-  <Project>https://github.com/openchamber/openchamber</Project>
+  <Project>https://github.com/Cyberschorsch/openchamber-docker</Project>
   <ReadMe/>
   <Overview>OpenChamber is an open-source workspace for running and reviewing AI coding work.</Overview>
   <Category>AI:</Category>
