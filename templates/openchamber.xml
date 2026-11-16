@@ -9,7 +9,7 @@
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
   <Support/>
-  <Project>https://github.com/Cyberschorsch/openchamber-docker</Project>
+  <Project>https://github.com/openchamber/openchamber</Project>
   <ReadMe/>
   <Overview>OpenChamber is an open-source workspace for running and reviewing AI coding work.</Overview>
   <Category>AI:</Category>
@@ -19,14 +19,23 @@
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
-  <DateInstalled/>
+  <DateInstalled/>>
   <DonateText/>
   <DonateLink/>
   <Requires/>
-  <Config Name="OPENCHAMBER_UI_PASSWORD" Target="OPENCHAMBER_UI_PASSWORD" Default="default" Mode="" Description="Default password is 'default'" Type="Variable" Display="always" Required="false" Mask="true">default</Config>
-  <Config Name="Config" Target="/home/openchamber/.config/opencode" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/config</Config>
-  <Config Name="Data" Target="/home/openchamber/.config/openchamber" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/data</Config>
-  <Config Name="Workspaces" Target="/home/openchamber/workspaces" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/workspaces</Config>
-  <Config Name="Webui" Target="3000" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">3500</Config>
+  <Config Name="OPENCHAMBER_UI_PASSWORD" Target="OPENCHAMBER_UI_PASSWORD" Default="default" Mode="" Description="Default password is 'default'" Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="Config" Target="/home/agent/.config/opencode" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/config</Config>
+  <Config Name="Data" Target="/home/agent/.config/openchamber" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/data</Config>
+  <Config Name="OpenCode data" Target="/home/agent/.local/share/opencode" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/opencode-data</Config>
+  <Config Name="Workspaces" Target="/home/agent/workspaces" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/workspaces</Config> 
+  <Config Name="Webui" Target="3000" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">3000</Config>
+  <Config Name="PUID" Target="PUID" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">100</Config>
+  <Config Name="NPM" Target="/home/agent/.npm" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/openchamber/npm</Config>
+  <Config Name="GH_TOKEN" Target="GH_TOKEN" Default="" Mode="" Description="GitHub token, used by git over HTTPS and by gh (GITHUB_TOKEN works too)" Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="GITLAB_TOKEN" Target="GITLAB_TOKEN" Default="" Mode="" Description="GitLab token, used by git over HTTPS and by glab" Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="GITLAB_HOST" Target="GITLAB_HOST" Default="gitlab.com" Mode="" Description="Only for a self-hosted GitLab" Type="Variable" Display="always" Required="false" Mask="false">gitlab.com</Config>
+  <Config Name="GIT_USER_NAME" Target="GIT_USER_NAME" Default="Openchamber Bot" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="GIT_USER_EMAIL" Target="GIT_USER_EMAIL" Default="openchamber@example.com" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false"></Config>
   <TailscaleStateDir/>
 </Container>
