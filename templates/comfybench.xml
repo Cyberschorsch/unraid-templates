@@ -29,7 +29,7 @@
   <DonateText/>
   <DonateLink/>
   <Requires/>
-  <Config Name="Webui" Target="8765" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">876</Config>
+  <Config Name="Webui" Target="8765" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">8765</Config>
   <Config Name="Data" Target="/data" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/data/comfybench</Config>
   <Config Name="PUID" Target="99" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">99</Config>
   <Config Name="PGID" Target="100" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">100</Config>
