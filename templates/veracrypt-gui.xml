@@ -13,7 +13,7 @@
     <Category>Security: Tools:</Category>
     <WebUI>http://[IP]:[PORT:5800]</WebUI>
     <TemplateURL/>
-    <Icon>https://veracrypt.fr/en/VeraCrypt128x128.png</Icon>
+    <Icon>https://raw.githubusercontent.com/Cyberschorsch/unraid-templates/main/images/veracrypt-gui-icon.png</Icon>
     <ExtraParams/>
     <PostArgs/>
     <CPUset/>

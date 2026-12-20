@@ -14,7 +14,7 @@
   <Category>AI:</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://www.gravatar.com/avatar/a45c6f674175d3ee880235a68b2cbf78?s=120&amp;amp;r=g&amp;amp;d=404</Icon>
+  <Icon>https://raw.githubusercontent.com/Cyberschorsch/unraid-templates/main/images/unsloth-studio-icon.png</Icon>
   <ExtraParams>--gpus all</ExtraParams>
   <PostArgs/>
   <CPUset/>
