@@ -26,10 +26,14 @@
   <Config Name="Studio Port" Target="8000" Default="8000" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8000</Config>
   <Config Name="Jupyter Lab" Target="8888" Default="8888" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8888</Config>
   <Config Name="SSH access" Target="22" Default="2222" Mode="tcp" Description="" Type="Port" Display="always" Required="false" Mask="false">22222</Config>
-  <Config Name="HF Cache" Target="/data/studio/cache " Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/cache</Config>
+  <Config Name="HF Cache" Target="/data/studio/cache" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/cache</Config>
   <Config Name="Exports" Target="/data/studio/exports" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/exports</Config>
   <Config Name="Auth" Target="/data/studio/auth" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/auth</Config>
   <Config Name="Output" Target="/data/studio/outputs" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/outputs/</Config>
+  <Config Name="Workspace" Target="/workspace" Default="" Mode="rw" Description="Notebooks, Triton cache and other workspace files - kept out of docker.img" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/workspace</Config>
+  <Config Name="Studio Home" Target="/opt/unsloth-studio" Default="" Mode="rw" Description="Unsloth Studio home: DB, file history, logs, runs, bundled assets - kept out of docker.img (re-sync host dir after image updates)" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/studio-home</Config>
+  <Config Name="UV Cache" Target="/opt/unsloth-studio-app/uv-cache" Default="" Mode="rw" Description="uv package cache (UV_CACHE_DIR) - kept out of docker.img" Type="Path" Display="always" Required="false" Mask="false">/mnt/cache/appdata/unsloth-studio/uv-cache</Config>
+  <Config Name="HF_HOME" Target="HF_HOME" Default="/data/studio/cache" Mode="" Description="HF_HOME home for Huggingface Hub downloaded files" Type="Variable" Display="always" Required="true" Mask="false">/data/studio/cache</Config>
   <Config Name="USER_PASSWORD" Target="USER_PASSWORD" Default="unsloth" Mode="" Description="" Type="Variable" Display="advanced" Required="false" Mask="true">unsloth</Config>
   <Config Name="SSH_KEY" Target="SSH_KEY" Default="" Mode="" Description="SSH public key for authentication" Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <TailscaleStateDir/>
